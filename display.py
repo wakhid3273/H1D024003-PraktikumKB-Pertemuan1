@@ -1,9 +1,3 @@
-"""
-display.py
-Berisi semua fungsi untuk menampilkan output ke layar.
-Dipisah agar logika tampilan tidak bercampur dengan logika program.
-"""
-
 LEBAR = 65
 
 
@@ -12,7 +6,6 @@ def garis(karakter: str = "─") -> str:
 
 
 def tampilkan_header() -> None:
-    """Tampilkan header saat program pertama dijalankan."""
     print("\n" + garis("═"))
     print("        PROGRAM CERITA OTOMATIS  —  Story Generator")
     print("        Struktur Data · Struktur Kontrol · Library")
@@ -20,14 +13,12 @@ def tampilkan_header() -> None:
 
 
 def tampilkan_menu() -> None:
-    """Tampilkan pilihan menu utama."""
     print("  [1] Buat cerita baru")
     print("  [2] Lihat statistik sesi")
     print("  [3] Keluar")
 
 
 def tampilkan_cerita(data: dict) -> None:
-    """Tampilkan satu cerita yang sudah dibuat."""
     print(f"\n{garis()}")
     print(f"  GENRE    : {data['genre'].upper()}")
     print(f"  KARAKTER : {data['karakter']}")
@@ -38,5 +29,4 @@ def tampilkan_cerita(data: dict) -> None:
 
 
 def tampilkan_pesan_keluar() -> None:
-    """Tampilkan pesan perpisahan."""
-    print("\n  Sampai jumpa, penulis! Semoga inspirasimu terus mengalir.\n")
+    print("\n  Sampai jumpa, penikmat cerita.\n")

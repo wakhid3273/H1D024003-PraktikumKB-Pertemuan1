@@ -1,10 +1,3 @@
-"""
-generator.py
-Logika pembuatan cerita. Semua elemen diambil dari pool
-genre yang sama agar cerita konsisten.
-Library: random, textwrap
-"""
-
 import random
 import textwrap
 
@@ -12,7 +5,6 @@ from data import DATA_GENRE, TEMPLATE_CERITA, GENRE_TERSEDIA
 
 
 def ambil_pool(genre: str) -> dict:
-    """Ambil pool data sesuai genre. Jika acak, gabungkan semua."""
     if genre != "acak":
         return DATA_GENRE[genre]
 
@@ -24,7 +16,6 @@ def ambil_pool(genre: str) -> dict:
 
 
 def buat_cerita(genre: str = "acak") -> dict:
-    """Buat cerita dengan semua elemen dari genre yang sama."""
     pool     = ambil_pool(genre)
     karakter = random.choice(pool["karakter"])
     lokasi   = random.choice(pool["lokasi"])

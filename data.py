@@ -1,8 +1,3 @@
-"""
-data.py
-Data cerita bertema Camelot, dipisah per genre.
-"""
-
 DATA_GENRE: dict = {
 
     "tragedi": {

@@ -1,8 +1,4 @@
 """
-main.py
-Titik masuk utama program Mesin Cerita Otomatis.
-Hanya berisi alur menu — logika ada di modul masing-masing.
-
 Jalankan dengan:
     python main.py
 """
